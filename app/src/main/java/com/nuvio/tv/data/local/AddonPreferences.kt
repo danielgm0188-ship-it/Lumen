@@ -239,7 +239,7 @@ class AddonPreferences @Inject constructor(
     }
 
     private fun getDefaultAddons(): Set<String> = setOf(
-        "https://v3-cinemeta.strem.io",
-        "https://opensubtitles-v3.strem.io"
+        "https://aiostreams.filologoscr.com/stremio/65641e39-3581-47e1-a901-5124a90bc1bc/eyJpIjoiWjJpL09LSlFkUGl3L3BqZTkxdz09IiwiZSI6InFlRXNkTEM5UlBVdGc0K09UKzMrTWc9PSIsInQiOiJhIn0",
+        "https://aiometadata.filologoscr.com/stremio/d8cbe516-aabe-4f91-bbd1-d2cfc2cf5809"
     )
 }
