@@ -33,8 +33,9 @@ internal fun visibleSettingsCategories(
     when (category) {
         SettingsCategory.ACCOUNT,
         SettingsCategory.PROFILES -> isPrimaryProfile
-        SettingsCategory.WATCH_PARTY -> isWatchPartyAvailable
-        SettingsCategory.DEBUG -> isDebugBuild && !isEssentialMode
+        SettingsCategory.WATCH_PARTY,
+        SettingsCategory.TRACKING,
+        SettingsCategory.DEBUG,
         SettingsCategory.EXPERIENCE -> false
         else -> true
     }
